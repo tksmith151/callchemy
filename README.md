@@ -1,2 +1,3 @@
-# callchemy
-a lightweight Python toolkit for enhancing callables
+# callguard
+
+a lightweight toolkit for enhancing callables

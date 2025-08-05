@@ -1,0 +1,18 @@
+[project]
+name = "callguard"
+version = "0.1.0"
+description = "a lightweight toolkit for protecting callables"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "isort",
+    "pytest",
+    "pytest-cov",
+    "ruff",
+]
+
+[tool.isort]
+profile = "black"
